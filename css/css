@@ -1,0 +1,246 @@
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f8;
+  overflow: hidden;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+h1 {
+  margin: 0 0 10px 0;
+}
+
+#search {
+  padding: 8px 10px;
+  width: 320px;
+  margin-bottom: 12px;
+}
+
+/* === VIEWPORT === */
+#viewport {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 110px); /* FULL WINDOW */
+  overflow: auto;
+  background: #f9fafb;
+  border: 1px solid #dcdcdc;
+}
+
+/* === CANVAS === */
+#canvas {
+  position: relative;
+  min-width: 1600px;   /* agar horizontal tidak sempit */
+  min-height: 900px;   /* agar vertical lega */
+  transform-origin: 0 0;
+}
+
+/* === SVG LINES === */
+#lines {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+/* === NODE === */
+.node {
+  position: absolute;
+  background: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border-left: 6px solid #2ecc71;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  min-width: 180px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.node.leaf {
+  border-left-color: #f39c12;
+}
+
+.icon {
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* === isi node === */
+.node-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* === tombol + / − === */
+.icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #2ecc71;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  line-height: 20px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* === teks label === */
+.label {
+  white-space: nowrap;
+}
+
+/* === leaf node tidak punya icon === */
+.node.leaf .icon {
+  display: none;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #2ecc71;
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  line-height: 20px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.icon.left {
+  margin-right: 6px;
+}
+
+.icon.right {
+  margin-left: 6px;
+}
+
+.node-content {
+  display: flex;
+  align-items: center;
+}
+
+#resetView {
+  padding: 8px 12px;
+  margin-left: 8px;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #ffffff;
+}
+
+#resetView:hover {
+  background: #f0f0f0;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.meta {
+  font-size: 11px;
+  opacity: 0.8;
+}
+
+.meta.hs {
+  color: #555;
+}
+
+.meta.ratio {
+  background: #2c3e50;
+  color: white;
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 8px;
+  width: fit-content;
+  margin-top: 4px;
+}
+
+.meta.app {
+  color: #f39c12;
+}
+
+.search-results {
+  position: absolute;
+  background: #fff;
+  border: 1px solid #ccc;
+  width: 300px;
+  max-height: 240px;
+  overflow-y: auto;
+  display: none;
+  z-index: 1000;
+}
+
+.search-item {
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.search-item:hover {
+  background: #f0f0f0;
+}
+
+#viewport.dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+#viewport {
+  cursor: grab;
+}
+
+#zoomControls {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 6px 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  z-index: 2000;
+}
+
+#zoomControls button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 6px;
+  background: #f0f0f0;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#zoomControls button:hover {
+  background: #e0e0e0;
+}
+
+#zoomIndicator {
+  min-width: 48px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+}
