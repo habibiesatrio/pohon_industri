@@ -1,0 +1,171 @@
+{
+  "id": "coconut",
+  "label": "Coconut Fruit",
+  "type": "raw",
+  "meta": {
+    "hs": "08011200",
+    "category": "Raw Material"
+  },
+  "children": [
+    {
+      "id": "coconut_water",
+      "label": "Coconut Water",
+      "type": "raw",
+      "meta": {
+        "hs": "20098920",
+        "ratio": "1x"
+      },
+      "children": [
+        {
+          "id": "nata_de_coco",
+          "label": "Nata de Coco",
+          "type": "final",
+          "meta": {
+            "hs": "21069099",
+            "ratio": "7x",
+            "application": "High-fibre food"
+          }
+        },
+        {
+          "id": "coconut_water_concentrate",
+          "label": "Coconut Water Concentrate",
+          "type": "final",
+          "meta": {
+            "hs": "20098930",
+            "ratio": "14x",
+            "application": "Electrolyte-rich hydration source"
+          }
+        },
+        {
+          "id": "coco_vinegar",
+          "label": "Coco Vinegar",
+          "type": "final",
+          "meta": {
+            "hs": "22090000",
+            "ratio": "5x",
+            "application": "Digestive health"
+          }
+        }
+      ]
+    },
+    {
+      "id": "coconut_meat",
+      "label": "Coconut Meat",
+      "type": "raw",
+      "meta": {
+        "hs": "08011990",
+        "ratio": "1x"
+      },
+      "children": [
+        {
+          "id": "desiccated_coconut",
+          "label": "Desiccated Coconut",
+          "type": "intermediate",
+          "meta": {
+            "hs": "08011100",
+            "ratio": "5.5x"
+          },
+          "children": [
+            {
+              "id": "coconut_milk",
+              "label": "Coconut Milk",
+              "type": "final",
+              "meta": {
+                "hs": "21069093",
+                "application": "Food ingredient"
+              }
+            },
+            {
+              "id": "virgin_coconut_oil",
+              "label": "Virgin Coconut Oil",
+              "type": "final",
+              "meta": {
+                "hs": "15131110",
+                "application": "Food supplement"
+              }
+            }
+          ]
+        },
+        {
+          "id": "copra",
+          "label": "Copra",
+          "type": "intermediate",
+          "meta": {
+            "hs": "12030000",
+            "ratio": "3.7x"
+          },
+          "children": [
+            {
+              "id": "coconut_oil",
+              "label": "Coconut Oil",
+              "type": "final",
+              "meta": {
+                "hs": "15131990",
+                "application": "Cooking oil"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coconut_shell",
+      "label": "Coconut Shell",
+      "type": "raw",
+      "meta": {
+        "ratio": "1x"
+      },
+      "children": [
+        {
+          "id": "shell_charcoal",
+          "label": "Coconut Shell Charcoal",
+          "type": "intermediate",
+          "meta": {
+            "hs": "44022010",
+            "ratio": "4.6x"
+          },
+          "children": [
+            {
+              "id": "activated_carbon",
+              "label": "Activated Carbon",
+              "type": "final",
+              "meta": {
+                "hs": "38021010",
+                "application": "Adsorbent"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coconut_fiber",
+      "label": "Coconut Fiber",
+      "type": "raw",
+      "meta": {
+        "hs": "53050021",
+        "ratio": "1x"
+      },
+      "children": [
+        {
+          "id": "cocopeat",
+          "label": "Cocopeat",
+          "type": "final",
+          "meta": {
+            "hs": "53050090",
+            "application": "Planting media"
+          }
+        },
+        {
+          "id": "coconut_board",
+          "label": "Coconut Board",
+          "type": "final",
+          "meta": {
+            "hs": "53050022",
+            "application": "Building material"
+          }
+        }
+      ]
+    }
+  ]
+}
